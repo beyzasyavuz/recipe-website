@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RecipeHub — Delicious Recipes</title>
+  <meta name="description" content="RecipeHub is a recipe website with easy, delicious recipes and cooking tips." />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="brand" href="index.html">RecipeHub</a>
+
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <label class="sr-only" for="nav-search">Search</label>
+        <input id="nav-search" class="nav-search" type="search" placeholder="Search recipes..." />
+
+        <a class="icon-link" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a class="icon-link" href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a class="icon-link" href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Discover delicious recipes, made simple.</h1>
+        <p>Browse easy meals, desserts, and healthy options. Save time and cook with confidence.</p>
+        <a class="btn" href="recipes.html">Explore Recipes</a>
+      </div>
+    </section>
+
+    <section class="section" id="featured">
+      <h2>Featured Recipes</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Classic Pasta</h3>
+          <p>Quick and tasty dinner in 20 minutes.</p>
+        </article>
+        <article class="card">
+          <h3>Chocolate Brownie</h3>
+          <p>Rich, fudgy, and perfect for dessert.</p>
+        </article>
+        <article class="card">
+          <h3>Fresh Salad Bowl</h3>
+          <p>Light, healthy, and full of flavor.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <h2>Popular Categories</h2>
+      <div class="grid">
+        <article class="card"><h3>Breakfast</h3><p>Start your day right.</p></article>
+        <article class="card"><h3>Main Dishes</h3><p>Easy lunch & dinner ideas.</p></article>
+        <article class="card"><h3>Desserts</h3><p>Sweet treats for everyone.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> RecipeHub. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
